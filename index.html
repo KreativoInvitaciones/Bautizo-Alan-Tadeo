@@ -96,6 +96,8 @@ button{font:inherit}
 .footnote{text-align:center;margin:21px auto 0;font:10px system-ui,sans-serif;letter-spacing:.2em;color:#98a9b4}
 @media(max-height:690px){.slide-wrap{align-items:flex-start;padding:3px 0}.story-card{padding:21px 18px}.intro-inner{min-height:0}.portrait{width:min(59vw,235px)}.quote{font-size:17px}.mini-photo{width:100px;height:100px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.exact-place-link{display:block;max-width:320px;margin:13px auto 0;padding:12px;border-radius:14px;border:1px solid #cfad70;background:#ffffffd8;color:#285876;text-decoration:underline;text-underline-offset:3px;font-size:14px;line-height:1.35;font-weight:600;text-align:center}
+.exact-place-link:focus-visible{outline:3px solid #285876;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -175,8 +177,9 @@ button{font:inherit}
         <div class="deco-line"></div>
         <p class="upper">A partir de las</p>
         <p class="event-time">4:00 p. m.</p>
-        <a class="btn-link" href="https://maps.app.goo.gl/xdg1FsjVF7SG7rAt6" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación de la fiesta en Google Maps"><svg><use href="#map-pin"/></svg>Ver fiesta y cómo llegar</a>
-        <p class="small-note">Se abrirá Google Maps. Selecciona «Cómo llegar» para ver tu ruta.</p>
+        <a class="btn-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=20.3260014%2C-101.8459419&amp;travelmode=driving&amp;dir_action=navigate" target="_blank" rel="noopener noreferrer" aria-label="Obtener indicaciones desde tu ubicación hasta la entrada de la fiesta"><svg><use href="#map-pin"/></svg>Cómo llegar a la fiesta</a>
+        <a class="exact-place-link" href="https://maps.app.goo.gl/RnTzSWipccN7ZyaD6" target="_blank" rel="noopener noreferrer" aria-label="Ver el punto exacto compartido por la familia">Ver ubicación exacta compartida</a>
+        <p class="small-note">Google Maps puede usar tu ubicación actual para calcular la ruta. Si no tienes la ubicación activada, podrás elegir desde dónde salir.</p>
       </article></div>
     </section>
     <section class="slide sky" data-slide="5" aria-label="Confirmación de asistencia">
